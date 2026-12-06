@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Warna & font didefinisikan SEKALI di sini, lalu dipakai lewat class: bg-brand, text-ink, font-display, dst. */
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0b2545;
+  --color-brand: #1d5fe0;
+  --color-brand-dark: #1747ad;
+  --color-sky: #cfe0ff;
+  --color-paper: #eaf2ff;   /* latar utama (biru sangat muda) */
+  --color-mist: #dbe8ff;    /* latar section selang-seling */
+  --color-card: #f6f9ff;    /* kartu: putih kebiruan, bukan putih polos */
+  --color-line: #bcd1f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* animasi ringan: kartu hero mengambang pelan (murni CSS, hemat performa) */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-float { animation: none; }
+}
