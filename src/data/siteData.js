@@ -13,6 +13,7 @@ export const navLinks = [
 
 export const profile = {
   name: "Ahmad Mufarizal Hammi",
+  shortName: "Mufarizal",
   role: "Backend / Web Developer",
   tagline:
     "Membangun aplikasi web, mengintegrasikan data perangkat, dan memastikan sistemnya berjalan di lapangan.",
@@ -70,9 +71,21 @@ export const projects = [
     meta: "Tugas akhir individu",
     summary:
       "Aplikasi berbasis peran yang merangkum absensi, nilai, dan perilaku siswa menjadi skor SAW dan kategori prioritas. Hasil AI (Gemini) ditampilkan sebagai hipotesis yang perlu ditinjau guru.",
-    stack: ["Laravel", "PostgreSQL", "Blade", "Tailwind CSS", "Chart.js", "Gemini API"],
+    stack: [
+      "Laravel",
+      "PostgreSQL",
+      "Blade",
+      "Tailwind CSS",
+      "Chart.js",
+      "Gemini API",
+    ],
     flow: ["Data sekolah", "SAW", "Prioritas", "Gemini AI"],
-    links: [{ label: "Kode di GitHub", href: "https://github.com/mufarizal/ews-smansa-v2" }],
+    links: [
+      {
+        label: "Kode di GitHub",
+        href: "https://github.com/mufarizal/ews-smansa-v2",
+      },
+    ],
   },
   {
     title: "CMSStaging: IoT Monitoring",
@@ -81,7 +94,12 @@ export const projects = [
       "Dashboard untuk memantau arus listrik, suhu, dan kelembapan dari beberapa perangkat. Data masuk lewat MQTT, tersimpan sebagai riwayat, bisa difilter, dan diekspor ke Excel.",
     stack: ["Laravel", "PostgreSQL", "MQTT", "ApexCharts", "Tailwind CSS"],
     flow: ["Sensor IoT", "MQTT", "Laravel", "PostgreSQL", "Dashboard"],
-    links: [{ label: "Kode di GitHub", href: "https://github.com/mufarizal/iot-panel-v2" }],
+    links: [
+      {
+        label: "Kode di GitHub",
+        href: "https://github.com/mufarizal/iot-panel-v2",
+      },
+    ],
   },
   {
     title: "Ayumi Nihonggo Gakkou",
@@ -89,7 +107,9 @@ export const projects = [
     summary:
       "Sistem informasi internal lembaga pendidikan. Bagian saya: hak akses berbasis role, template tampilan per role, dan modul akademik (program, kelas, jadwal, pendaftaran, kegiatan, presensi).",
     stack: ["Laravel", "MySQL", "Laravel Breeze", "Blade", "Tailwind CSS"],
-    links: [{ label: "Aplikasi produksi", href: "https://freelancer.ayumi.co.id" }],
+    links: [
+      { label: "Aplikasi produksi", href: "https://freelancer.ayumi.co.id" },
+    ],
     note: "Repository privat.",
   },
   {
@@ -118,7 +138,11 @@ export const skills = {
   Frontend: ["HTML", "CSS", "JavaScript", "Blade", "Tailwind CSS", "Bootstrap"],
   Tools: ["Git", "GitHub", "Postman", "Laravel Breeze"],
   Infrastruktur: ["Linux", "Server", "Jaringan"],
-  "AI & sertifikasi": ["AI API", "BNSP Junior Web Developer", "DTS AI Beginner"],
+  "AI & sertifikasi": [
+    "AI API",
+    "BNSP Junior Web Developer",
+    "DTS AI Beginner",
+  ],
 };
 
 export const contact = {
