@@ -10,29 +10,27 @@ export default function Contact() {
   const yRings = useTransform(scrollYProgress, [0, 1], [reduce ? 0 : 120, 0]);
 
   return (
-    <section id="contact" ref={ref} className="relative overflow-hidden bg-brand py-28 text-white">
-      <motion.div aria-hidden style={{ y: yRings }} className="pointer-events-none absolute -right-32 -top-10">
-        <div className="h-[28rem] w-[28rem] rounded-full border border-white/20" />
-        <div className="absolute inset-12 rounded-full border border-white/20" />
-        <div className="absolute inset-24 rounded-full border border-white/20" />
+    <section id="contact" ref={ref} className="relative overflow-clip bg-paper py-24">
+      {/* cincin dekoratif (parallax), warna biru tipis */}
+      <motion.div aria-hidden style={{ y: yRings }} className="pointer-events-none absolute -right-32 -top-24">
+        <div className="h-[28rem] w-[28rem] rounded-full border border-brand/25" />
+        <div className="absolute inset-12 rounded-full border border-brand/25" />
+        <div className="absolute inset-24 rounded-full border border-brand/25" />
       </motion.div>
 
       <div className="relative mx-auto max-w-6xl px-6">
-        <h2 className="max-w-2xl font-display text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">
-          {contact.headline}
-        </h2>
         <a
           href={`mailto:${contact.email}`}
-          className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-brand transition-colors hover:bg-sky"
+          className="inline-flex items-center gap-2 rounded-full bg-brand px-6 py-3 font-semibold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-brand-dark hover:shadow-lg hover:shadow-brand/30"
         >
           <Mail size={18} />
           {contact.email}
         </a>
-        <div className="mt-6 flex gap-6 font-medium">
-          <a href={contact.github} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-sky">
+        <div className="mt-6 flex gap-6 font-medium text-brand">
+          <a href={contact.github} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-brand-dark">
             GitHub
           </a>
-          <a href={contact.linkedin} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-sky">
+          <a href={contact.linkedin} target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-brand-dark">
             LinkedIn
           </a>
         </div>

@@ -122,7 +122,6 @@ export const skills = {
 };
 
 export const contact = {
-  headline: "Terbuka untuk posisi Junior Backend / Web Developer.",
   email: "ahmadmufaridzal@gmail.com",
   github: "https://github.com/mufarizal",
   linkedin: "https://linkedin.com/in/ahmad-mufarizal-hammi-70a909299",
