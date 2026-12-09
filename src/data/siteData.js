@@ -14,7 +14,7 @@ export const navLinks = [
 export const profile = {
   name: "Ahmad Mufarizal Hammi",
   shortName: "Mufarizal",
-  role: "Backend / Web Developer",
+  role: "IT Support & Web Developer",
   tagline:
     "Membangun aplikasi web, mengintegrasikan data perangkat, dan memastikan sistemnya berjalan di lapangan.",
   cvUrl: "/cv.pdf",
